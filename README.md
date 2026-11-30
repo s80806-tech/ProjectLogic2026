@@ -7,19 +7,17 @@ TEAM ROLES
    
    Matrix Number : S80806
    
-   Roles :write team roles in README.
+   Roles : write team roles in README.
    
+   - (Calculate Rental Price) Functional Requirements 4 
 
+   - (Make Car Booking) Functional Requirements 5 
 
-   - First point:() Functional Requirements 4
+   - Description, Flowcharts & Pseudocode for "Calculate Rental Price"
 
-   - Second point:() Functional Requirements 5
+   - Description, Flowcharts & Pseudocode for "Make Car Booking" 
 
-   - Third point : Description, Flowcharts & Pseudocode for 
-
-   - Fourth point :Description, Flowcharts & Pseudocode for
-
-   - Fifth pointCreate folder /pseudocode at GitHub and compile it in the folder /pseudocode
+   - Create folder /pseudocode at GitHub and compile it in the folder /pseudocode
 
    
 3. Name : Nurul Najihah Husna Binti Zulkarnain
