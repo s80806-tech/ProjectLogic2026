@@ -9,15 +9,15 @@ TEAM ROLES
    
    Roles :write team roles in README.
    
-(): Functional Requirements 4
+   *(): Functional Requirements 4
 
-(): Functional Requirements 5
+   (): Functional Requirements 5
 
-Description, Flowcharts & Pseudocode for 
+   Description, Flowcharts & Pseudocode for 
 
-Description, Flowcharts & Pseudocode for 
+   Description, Flowcharts & Pseudocode for 
 
-Create folder /pseudocode at GitHub and compile it in the folder /pseudocode
+   Create folder /pseudocode at GitHub and compile it in the folder /pseudocode
 
    >
    
