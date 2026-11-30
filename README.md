@@ -9,17 +9,18 @@ TEAM ROLES
    
    Roles :write team roles in README.
    
-   *(): Functional Requirements 4
 
-   (): Functional Requirements 5
 
-   Description, Flowcharts & Pseudocode for 
+   - First point:() Functional Requirements 4
 
-   Description, Flowcharts & Pseudocode for 
+   - Second point:() Functional Requirements 5
 
-   Create folder /pseudocode at GitHub and compile it in the folder /pseudocode
+   - Third point : Description, Flowcharts & Pseudocode for 
 
-   >
+   - Fourth point :Description, Flowcharts & Pseudocode for
+
+   - Fifth pointCreate folder /pseudocode at GitHub and compile it in the folder /pseudocode
+
    
 3. Name : Nurul Najihah Husna Binti Zulkarnain
 
