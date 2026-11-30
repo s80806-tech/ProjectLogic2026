@@ -8,15 +8,20 @@ TEAM ROLES
    Matrix Number : S80806
    
    Roles :write team roles in README.
+   
 (): Functional Requirements 4
+
 (): Functional Requirements 5
+
 Description, Flowcharts & Pseudocode for 
+
 Description, Flowcharts & Pseudocode for 
+
 Create folder /pseudocode at GitHub and compile it in the folder /pseudocode
 
    >
    
-2. Name : Nurul Najihah Husna Binti Zulkarnain
+3. Name : Nurul Najihah Husna Binti Zulkarnain
 
    Matrix Number :S80888
 
@@ -24,7 +29,7 @@ Create folder /pseudocode at GitHub and compile it in the folder /pseudocode
 
    >
 
-3. Name : Nur Syakila Syamil Binti Shahrul Nizam 
+4. Name : Nur Syakila Syamil Binti Shahrul Nizam 
 
    Matrix Number : S86118
 
